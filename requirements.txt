@@ -1,0 +1,8 @@
+# ─ 파이썬 라이브러리 목록 ─
+# Dockerfile 의 `RUN pip install -r requirements.txt` 가 이 파일을 읽어 설치한다.
+# 버전을 고정(==)하면 "내 컴에선 됐는데" 문제를 크게 줄일 수 있다. (세션자료: 이식성)
+
+fastapi==0.111.0            # 웹 API 프레임워크
+uvicorn[standard]==0.30.1  # FastAPI를 실행하는 서버(ASGI). --reload 기능 포함
+sqlalchemy==2.0.30         # 파이썬에서 DB를 다루는 ORM
+psycopg2-binary==2.9.9     # PostgreSQL 드라이버 (SQLAlchemy가 내부적으로 사용)
